@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="./images/favicon-32x32.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <section class="container">
+      <!-- Text Div -->
+      <div class="text-div">
+        <h1>Learn to code by watching others</h1>
+        <p>
+          See how expreience developers solve problem in real time. Watching
+          scripted tutorials is great, but understanding how developers think is
+          invaluable.
+        </p>
+      </div>
+      <!-- Form Div -->
+      <div class="form-div">
+        <div class="free-try">
+          <p><span>Try it free 7 days </span>then $20/mo. thereafter</p>
+        </div>
+        <form action="submit" id="form">
+          <input required type="text" id="firstName" placeholder="First Name" />
+          <input required type="text" id="lastName" placeholder="Last Name" />
+          <input
+            required
+            type="email"
+            id="emailAddress"
+            placeholder="Email Address"
+          />
+          <input
+            required
+            type="password"
+            id="password"
+            placeholder="Password"
+          />
+          <small id="passwordMessage">
+            Password must be more than 6 characters and include a special
+            symbol.
+          </small>
+          <button type="submit" id="submitBtn">CLAIM YOUR FREE TRIAL</button>
+          <h6>
+            By clicking on the button you are agreeing to our
+            <span>Terms and Services</span>
+          </h6>
+        </form>
+      </div>
+    </section>
+    <!-- Overlay section-->
+    <div class="overlay-container hidden" id="overlay-container">
+      <div class="overlay">
+        <div class="overlay-content" id="overlay-content">
+          <button class="close-btn" id="close-btn">X</button>
+          <div class="contents" id="content"></div>
+          <h4>Are you sure this details are accurate</h4>
+          <div class="ok-btn" id="ok-btn">Yes</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>

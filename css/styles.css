@@ -1,0 +1,228 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  background-image: url("../images/bg-intro-desktop.png");
+  background-color: rgb(255, 132, 131);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 100dvh;
+  color: rgb(255, 255, 255);
+  padding: 0 50px;
+  font-family: sans-serif;
+}
+
+.text-div h1 {
+  font-size: 5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.text-div p {
+  font-size: 1.05rem;
+  font-weight: 500;
+  max-width: 500px;
+  line-height: 150%;
+}
+
+.form-div {
+  width: 50%;
+}
+
+.free-try {
+  background-color: rgb(94, 84, 163);
+  padding: 15px;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  border-radius: 8px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.free-try p {
+  text-align: center;
+  font-size: 18px;
+}
+
+.free-try span {
+  font-weight: 600;
+}
+
+form {
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+  background-color: rgb(255, 255, 255);
+  margin-top: 20px;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+form input,
+button {
+  width: 100%;
+  margin-top: 15px;
+  outline-color: rgb(97, 92, 123);
+  border: 1px solid rgb(166, 165, 169);
+  padding: 20px;
+  color: rgb(52, 51, 57);
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+form input::placeholder {
+  color: rgb(95, 94, 98);
+}
+
+form button {
+  background-color: rgb(55, 204, 137);
+  color: rgb(255, 255, 255);
+  text-align: center;
+  border: none;
+}
+
+form button:hover {
+  background-color: rgb(119, 226, 180);
+  cursor: pointer;
+}
+
+h6 {
+  color: rgb(188, 186, 205);
+}
+
+h6 span {
+  color: rgb(245, 146, 153);
+  margin-top: 35px;
+}
+
+.overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.3);
+  height: 100dvh;
+  width: 100%;
+  position: absolute;
+  top: 0;
+}
+
+.overlay-content {
+  background-color: rgb(255, 132, 131);
+  position: relative;
+  padding: 10px;
+  border-radius: 8px;
+  width: 500px;
+  height: 300px;
+}
+
+.close-btn {
+  background-color: transparent;
+  border: none;
+  position: absolute;
+  top: -17px;
+  right: 10px;
+  text-align: end;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.close-btn:hover {
+  cursor: pointer;
+}
+
+.overlay-content h4 {
+  margin-left: 10px;
+}
+
+.ok-btn {
+  text-align: end;
+  position: absolute;
+  bottom: 17px;
+  margin-left: 10px;
+  background-color: rgb(55, 204, 137);
+  padding: 8px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.ok-btn:hover {
+  cursor: pointer;
+  color: rgb(255, 255, 255);
+  background-color: rgb(87, 224, 165);
+}
+
+.contents {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.contents p {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.overlay-container.hidden {
+  display: none;
+}
+
+form small {
+  color: red;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .container {
+    background-image: url("../images/bg-intro-mobile.png");
+    flex-direction: column;
+    row-gap: 30px;
+    height: auto;
+    text-align: center;
+    padding: 20px 30px;
+  }
+
+  .text-div h1 {
+    font-size: 3rem;
+  }
+
+  .form-div {
+    width: 100%;
+  }
+
+  .text-div p {
+    max-width: 100%;
+  }
+
+  .overlay {
+    height: 131.4dvh;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    height: 155dvh;
+    row-gap: 20px;
+  }
+
+  .overlay {
+    padding: 10px;
+    height: 155dvh;
+  }
+
+  .overlay-content {
+    height: 300px;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    height: 175dvh;
+  }
+
+  .overlay {
+    height: 175dvh;
+  }
+}

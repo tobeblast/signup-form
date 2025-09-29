@@ -90,6 +90,7 @@ form button:hover {
 
 h6 {
   color: rgb(188, 186, 205);
+  margin-top: 15px;
 }
 
 h6 span {
@@ -178,14 +179,16 @@ form small {
   .container {
     background-image: url("../images/bg-intro-mobile.png");
     flex-direction: column;
+    justify-content: center;
     row-gap: 30px;
-    height: auto;
+    height: 100dvh;
     text-align: center;
-    padding: 20px 30px;
+    padding: 20px;
   }
 
   .text-div h1 {
     font-size: 3rem;
+    margin-bottom: 10px;
   }
 
   .form-div {
@@ -197,14 +200,14 @@ form small {
   }
 
   .overlay {
-    height: 131.4dvh;
+    height: 100dvh;
   }
 }
 
 @media (max-width: 500px) {
   .container {
     height: 155dvh;
-    row-gap: 20px;
+    /* row-gap: 20px; */
   }
 
   .overlay {
